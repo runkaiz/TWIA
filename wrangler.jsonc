@@ -1,0 +1,10 @@
+{
+	"name": "twia",
+	"compatibility_date": "2026-12-01",
+	"assets": {
+		"directory": "./build",
+		"not_found_handling": "404-page"
+	},
+	"routes": [{ "pattern": "twia.runkaizhang.xyz", "custom_domain": true }],
+	"workers_dev": true
+}
